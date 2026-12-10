@@ -179,7 +179,22 @@ export default function Projects() {
                         </h3>
 
                         {project.status === "in-progress" ? (
-                          <span className="...">En cours</span>
+                          <span
+                            className="inline-flex
+                              self-start
+                              items-center
+                              rounded-full
+                              border border-amber-500/20
+                              bg-amber-500/10
+                              px-3
+                              py-1
+                              text-xs
+                              font-medium
+                              text-amber-400
+                              whitespace-nowrap"
+                          >
+                            En cours
+                          </span>
                         ) : (
                           <div className="flex flex-wrap gap-2 mt-2">
                             {(

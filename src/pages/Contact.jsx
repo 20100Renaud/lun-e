@@ -33,7 +33,10 @@ function ContactForm() {
           "
           />
 
-          <Button className="w-full sm:w-auto">Envoyer le message</Button>
+          <Button className="w-full sm:w-auto" disabled>
+            Envoyer le message
+          </Button>
+          <p>* Fonction bientôt disponible</p>
         </form>
       </div>
     </Card>
