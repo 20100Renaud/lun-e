@@ -1,5 +1,4 @@
 import { Routes, Route, useLocation } from "react-router-dom";
-import { scrollToTop } from "./utils/scrollToTop";
 import { useEffect } from "react";
 import BackToTop from "./components/ui/BackToTop";
 import Navbar from "./components/layout/Navbar";

@@ -1,8 +1,7 @@
-import { Link, useNavigate, useLocation } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useState } from "react";
 import LogoOrbit from "../ui/LogoOrbit";
-import { Menu, X } from "lucide-react";
 import Container from "./Container";
 
 const links = [
@@ -21,7 +20,6 @@ const links = [
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const location = useLocation();
   const navigate = useNavigate();
 
   // Navigation Nav

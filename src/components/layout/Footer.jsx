@@ -1,5 +1,3 @@
-import { ExternalLink, Mail } from "lucide-react";
-
 import Container from "./Container";
 
 export default function Footer() {
