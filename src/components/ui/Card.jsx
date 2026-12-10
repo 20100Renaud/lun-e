@@ -4,7 +4,6 @@ export default function Card({ children, className = "" }) {
       className={`
         relative
         rounded-3xl
-        bg-white/[0.03]
         backdrop-blur-xl
         overflow-hidden
         transition-all duration-500

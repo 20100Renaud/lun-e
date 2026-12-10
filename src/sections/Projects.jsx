@@ -18,14 +18,23 @@ import Card from "../components/ui/Card";
 
 const projects = [
   {
-    title: "Eqcaetio",
+    title: "Site web et web mobile",
     responsive: ["desktop", "mobile"],
     category: "Site internet",
     status: "completed",
-    url: "https://eqcaetio.github.io/eqcaetio/",
+    links: [
+      {
+        name: "EQCAETIO",
+        url: "https://eqcaetio.github.io/eqcaetio/",
+      },
+      {
+        name: "CALAMINTHUS",
+        url: "https://20100renaud.github.io/Calaminthus/",
+      },
+    ],
     icon: Globe,
     description:
-      "Page professionnelle présentant l'activité, les contacts et des informations sur le metier de Marilyne JOBERT.",
+      "Pages professionnelles responsives présentant l'activité, les contacts et les informations utiles.",
   },
 
   {
@@ -60,7 +69,7 @@ const projects = [
     description:
       "Outil d’édition de partitions musicales pour un résultat homogène et personnalisable.",
   },
-  
+
   {
     title: "ShareUp",
     responsive: ["desktop", "mobile"],
@@ -170,65 +179,55 @@ export default function Projects() {
                         </h3>
 
                         {project.status === "in-progress" ? (
-                          <span
-                            className="
-                              inline-flex
-                              self-start
-                              items-center
-                              rounded-full
-                              border border-amber-500/20
-                              bg-amber-500/10
-                              px-3
-                              py-1
-                              text-xs
-                              font-medium
-                              text-amber-400
-                              whitespace-nowrap
-                            "
-                          >
-                            En cours
-                          </span>
+                          <span className="...">En cours</span>
                         ) : (
-                          project.url && (
-                            <a
-                              href={project.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="
-                                inline-flex
-                                self-start
-                                items-center
-                                gap-1.5
-                                rounded-full
-                                border border-emerald-500/20
-                                bg-emerald-500/10
-                                px-3 py-1
-                                text-xs
-                                font-medium
-                                text-emerald-400
-                                transition-colors
-                                hover:bg-emerald-500/20
-                                hover:text-emerald-300
-                              "
-                            >
-                              Visiter
-                              <ExternalLink size={13} />
-                            </a>
-                          )
+                          <div className="flex flex-wrap gap-2 mt-2">
+                            {(
+                              project.links ||
+                              (project.url
+                                ? [{ name: "Visiter", url: project.url }]
+                                : [])
+                            ).map((link) => (
+                              <a
+                                key={link.url}
+                                href={link.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="
+                                  inline-flex
+                                  items-center
+                                  gap-1.5
+                                  rounded-full
+                                  border border-emerald-500/20
+                                  bg-emerald-500/10
+                                  px-3 py-1
+                                  text-xs
+                                  font-medium
+                                  text-emerald-400
+                                  transition-colors
+                                  hover:bg-emerald-500/20
+                                  hover:text-emerald-300
+                                "
+                              >
+                                {link.name}
+                                <ExternalLink size={13} />
+                              </a>
+                            ))}
+                          </div>
                         )}
                       </div>
 
                       {/* Project icon */}
                       <div
                         className="
-                        w-16 h-16
-                        rounded-2xl
-                        bg-blue-500/10
-                        border border-blue-500/20
-                        flex items-center justify-center
-                        shrink-0
-                        ml-4
-                      "
+                          w-16 h-16
+                          rounded-2xl
+                          bg-blue-500/10
+                          border border-blue-500/20
+                          flex items-center justify-center
+                          shrink-0
+                          ml-4
+                        "
                       >
                         <Icon size={30} className="text-blue-400" />
                       </div>

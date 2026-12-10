@@ -4,7 +4,7 @@ export default function Button({ children, variant = "primary", href }) {
   const variants = {
     primary: "bg-blue-600 hover:bg-blue-500 text-white",
     secondary:
-      "border border-white/10 hover:border-blue-400 text-white bg-white/5",
+      "border border-white/10 hover:border-blue-400 text-white",
   };
 
   const styles = `
