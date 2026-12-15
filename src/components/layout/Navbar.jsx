@@ -307,7 +307,7 @@ export default function Navbar() {
                               closeMenu();
                             }}
                             className="
-                        text-lg
+                        sm:text-lg
                         text-zinc-400
                         hover:text-blue-400
                         text-left

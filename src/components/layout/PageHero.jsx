@@ -80,7 +80,7 @@ export default function PageHero({
             <p
               className="
                 text-zinc-400
-                text-lg
+                sm:text-lg
                 leading-relaxed
                 mb-10
               "

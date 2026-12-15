@@ -49,12 +49,12 @@ export default function Contact() {
             <p
               className="
                 text-zinc-300
-                text-lg
+                sm:text-lg
                 leading-relaxed
                 mb-10
               "
             >
-              Site internet, application web, outil métier ou solution de
+              Site internet, application web ou solution de
               gestion : construisons ensemble un outil adapté à votre besoin.
             </p>
 

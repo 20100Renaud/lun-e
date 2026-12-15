@@ -10,14 +10,12 @@ export default function HomeHero() {
       eyebrow="LUN·E | Lien d’Univers Numériques"
       title={
         <>
-          Outils
-          <span className="text-blue-500"> personnalisés</span>
+          <span className="text-blue-500">Vos idées méritent</span>
           <br />
-          pour les
-          <span className="text-cyan-400"> indépendants</span>
+          les bons outils.
         </>
       }
-      description="Développement de sites internet, applications web et outils de gestion"
+      description="Des sites internet, applications web et outils de gestion conçus sur mesure pour simplifier votre quotidien et développer vos projets."
       visual={
         <motion.img
           src={lune}
@@ -40,10 +38,10 @@ export default function HomeHero() {
       }
     >
       <div className="flex flex-col sm:flex-row gap-4">
-        <Button href="#projects">Découvrir mes projets</Button>
+        <Button href="#projects">Découvrir mes réalisations</Button>
 
         <Button href="/contact" variant="secondary">
-          Me contacter
+          Parlons de votre projet
         </Button>
       </div>
     </PageHero>

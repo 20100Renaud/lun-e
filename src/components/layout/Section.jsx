@@ -4,10 +4,9 @@ export default function Section({ children, id, className = "" }) {
       id={id}
       className={`
         relative
-        min-h-screen
         flex
         items-center
-        pt-24
+        py-24
         overflow-hidden
         ${className}
       `}

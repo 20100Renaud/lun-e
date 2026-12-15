@@ -26,7 +26,7 @@ export default function About() {
               relative
               text-zinc-400
               leading-relaxed
-              text-lg
+              sm:text-lg
               space-y-4
               flex flex-col justify-center
             "
@@ -46,11 +46,13 @@ export default function About() {
                 </p>
                 <p>
                   <i>
-                    Grâce à ma formation chez Holberton School, qui s'est clôturée en 2026, j’ai élargi
-                    mes compétences techniques et conçois mes propres applications. Aujourd’hui, je
-                    mets mon expérience au service de particuliers et d’entrepreneurs pour les accompagner dans la gestion de leur
-                    activité, l’élaboration de projets sur mesure et adaptés à
-                    leurs besoins.
+                    Grâce à ma formation chez Holberton School, qui s'est
+                    clôturée en 2026, j’ai élargi mes compétences techniques et
+                    conçois mes propres applications. Aujourd’hui, je mets mon
+                    expérience au service de particuliers et d’entrepreneurs
+                    pour les accompagner dans la gestion de leur activité,
+                    l’élaboration de projets sur mesure et adaptés à leurs
+                    besoins.
                   </i>
                 </p>
               </div>

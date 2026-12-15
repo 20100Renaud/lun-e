@@ -15,13 +15,12 @@ const services = [
   {
     icon: Smartphone,
     title: "Applications Web",
-    description:
-      "Des outils numériques personnalisés adaptés à vos besoins réels.",
+    description: "Des outils accessibles partout, à tout moment.",
   },
   {
     icon: BriefcaseBusiness,
     title: "Solution de gestion",
-    description: "Clients, animaux, facturation et suivi d’activité simplifiés.",
+    description: "Logiciel qui centralise votre activité professionnelle.",
   },
 ];
 
@@ -40,10 +39,11 @@ export default function Services() {
             const Icon = service.icon;
 
             return (
-              <Card key={service.title} className="p-10">
-                <Icon size={42} className="text-blue-400 mb-8" />
-
-                <h3 className="text-2xl font-bold mb-4">{service.title}</h3>
+              <Card key={service.title} className="p-4 sm:p-10">
+                <div className="flex items-center gap-2 mb-4">
+                  <Icon size={42} className="text-blue-400" />
+                  <h3 className="text-2xl font-bold">{service.title}</h3>
+                </div>
 
                 <p className="text-zinc-400 leading-relaxed">
                   {service.description}

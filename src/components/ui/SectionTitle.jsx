@@ -25,7 +25,7 @@ export default function SectionTitle({ eyebrow, title, description }) {
       <p
         className="
           text-zinc-400
-          text-lg
+          sm:text-lg
           leading-relaxed
         "
       >

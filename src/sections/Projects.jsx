@@ -270,7 +270,7 @@ export default function Projects() {
                     className="
                       text-zinc-400
                       leading-relaxed
-                      text-lg
+                      sm:text-lg
                     "
                   >
                     {project.description}

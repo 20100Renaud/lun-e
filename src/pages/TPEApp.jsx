@@ -18,11 +18,9 @@ export default function TPEApp() {
       eyebrow="GEST·AL"
       title={
         <>
-          Un outil de gestion
-          <span className="text-blue-500"> simple</span>
+          Simplifier vos consultations
           <br />
-          pour gagner du
-          <span className="text-cyan-400"> temps</span>
+          <span className="text-blue-500"> d'ostéopathie animale</span>
         </>
       }
       description="Contrôles et suivis efficaces de prestations animales."
