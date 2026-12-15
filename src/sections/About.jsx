@@ -3,7 +3,7 @@ import Section from "../components/layout/Section";
 import SectionTitle from "../components/ui/SectionTitle";
 import { motion } from "framer-motion";
 import { Quote } from "lucide-react";
-import photo from "../assets/photo_ID.jpg";
+import photo from "../assets/photo_ID.webp";
 
 export default function About() {
   return (

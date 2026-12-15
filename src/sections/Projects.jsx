@@ -63,7 +63,7 @@ const projects = [
     title: "Partisong",
     responsive: ["desktop"],
     category: "Application Web",
-    status: "completed",
+    status: "demo",
     url: "https://20100renaud.github.io/Partisong/",
     icon: Music4,
     description:
@@ -82,14 +82,14 @@ const projects = [
   },
 
   {
-    title: "Gest·AL",
+    title: "GestAL",
     responsive: ["desktop"],
     category: "Logiciel professionnel",
-    status: "in-progress",
-    url: "",
+    status: "demo",
+    url: "https://20100renaud.github.io/GestAl/",
     icon: BriefcaseBusiness,
     description:
-      "Solution de gestion clients, animaux, comptes-rendus, factures et suivi d’activité.",
+      "Solution de gestion de consultations d'ostéopathie animales",
   },
 ];
 
@@ -166,6 +166,8 @@ export default function Projects() {
                     </div>
 
                     <div className="flex justify-between min-w-0">
+
+
                       {/* Project title and link */}
                       <div className="flex flex-col flex-wrap">
                         <h3
@@ -180,18 +182,19 @@ export default function Projects() {
 
                         {project.status === "in-progress" ? (
                           <span
-                            className="inline-flex
+                            className="
+                              inline-flex
                               self-start
                               items-center
                               rounded-full
                               border border-amber-500/20
                               bg-amber-500/10
-                              px-3
-                              py-1
+                              px-3 py-1 mt-2
                               text-xs
                               font-medium
                               text-amber-400
-                              whitespace-nowrap"
+                              whitespace-nowrap
+                            "
                           >
                             En cours
                           </span>
@@ -200,34 +203,48 @@ export default function Projects() {
                             {(
                               project.links ||
                               (project.url
-                                ? [{ name: "Visiter", url: project.url }]
+                                ? [
+                                    {
+                                      name:
+                                        project.status === "demo"
+                                          ? "Démo"
+                                          : "Visiter",
+                                      url: project.url,
+                                    },
+                                  ]
                                 : [])
-                            ).map((link) => (
-                              <a
-                                key={link.url}
-                                href={link.url}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="
-                                  inline-flex
-                                  items-center
-                                  gap-1.5
-                                  rounded-full
-                                  border border-emerald-500/20
-                                  bg-emerald-500/10
-                                  px-3 py-1
-                                  text-xs
-                                  font-medium
-                                  text-emerald-400
-                                  transition-colors
-                                  hover:bg-emerald-500/20
-                                  hover:text-emerald-300
-                                "
-                              >
-                                {link.name}
-                                <ExternalLink size={13} />
-                              </a>
-                            ))}
+                            ).map((link) => {
+                              const isDemo = project.status === "demo";
+
+                              return (
+                                <a
+                                  key={link.url}
+                                  href={link.url}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className={`
+                                    inline-flex
+                                    items-center
+                                    gap-1.5
+                                    rounded-full
+                                    border
+                                    px-3 py-1
+                                    text-xs
+                                    font-medium
+                                    transition-colors
+                                    whitespace-nowrap
+                                    ${
+                                      isDemo
+                                        ? "border-purple-500/20 bg-purple-500/10 text-purple-400 hover:bg-purple-500/20 hover:text-purple-300"
+                                        : "border-emerald-500/20 bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20 hover:text-emerald-300"
+                                    }
+                                  `}
+                                >
+                                  {isDemo ? "Démo" : link.name}
+                                  <ExternalLink size={13} />
+                                </a>
+                              );
+                            })}
                           </div>
                         )}
                       </div>

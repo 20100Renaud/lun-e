@@ -1,6 +1,6 @@
 import PageHero from "../components/layout/PageHero";
 import Button from "../components/ui/Button";
-import lune from "../assets/Lune_seule.png";
+import lune from "../assets/Lune_seule.webp";
 import { motion } from "framer-motion";
 
 export default function HomeHero() {
