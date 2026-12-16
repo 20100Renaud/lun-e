@@ -2,7 +2,7 @@ import { ChartColumn, FileText, Users, Euro } from "lucide-react";
 import { motion } from "framer-motion";
 import Card from "../components/ui/Card";
 import PageHero from "../components/layout/PageHero";
-import Preview from "../assets/Preview.webp";
+import Preview from "../assets/GestALDashboard.webp";
 
 const features = [
   { id: "1", Icon: Users, title: "Fichier clients / animaux" },
