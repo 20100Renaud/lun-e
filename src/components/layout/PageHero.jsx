@@ -12,48 +12,32 @@ export default function PageHero({
   return (
     <section
       className={`
-        relative
+        relative flex items-center overflow-hidden
         ${fullHeight ? "min-h-[100dvh]" : "min-h-[80vh]"}
-        flex items-center
-        overflow-hidden
+
       `}
     >
       {/* Glow */}
       <div
         className="
-          absolute
-          top-[-200px]
-          left-[-100px]
-          w-[500px]
-          h-[500px]
-          rounded-full
-          bg-blue-500/15
-          blur-[120px]
+          absolute top-[-200px] left-[-100px]
+          w-[500px] h-[500px]
+          rounded-full bg-blue-500/15 blur-[120px]
         "
       />
 
       <div
         className="
-          absolute
-          bottom-[-200px]
-          right-[-100px]
-          w-[500px]
-          h-[500px]
-          rounded-full
-          bg-cyan-500/10
-          blur-[120px]
+          absolute bottom-[-200px] right-[-100px]
+          w-[500px] h-[500px]
+          rounded-full bg-cyan-500/10 blur-[120px]
         "
       />
 
       <Container>
         <div
           className="
-            relative z-10
-            w-full
-            grid lg:grid-cols-2
-            gap-20
-            items-center
-            pt-[100px]
+            relative z-10 w-full grid lg:grid-cols-2 gap-20 pt-[100px]
           "
         >
           <motion.div
@@ -66,24 +50,13 @@ export default function PageHero({
             </p>
 
             <h1
-              className="
-                text-5xl
-                md:text-7xl
-                font-black
-                leading-tight
-                mb-8
-              "
+              className="text-5xl md:text-7xl font-black leading-tight mb-8"
             >
               {title}
             </h1>
 
             <p
-              className="
-                text-zinc-400
-                sm:text-lg
-                leading-relaxed
-                mb-10
-              "
+              className="text-zinc-400 sm:text-lg leading-relaxed mb-10"
             >
               {description}
             </p>

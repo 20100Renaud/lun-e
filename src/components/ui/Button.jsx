@@ -5,6 +5,7 @@ export default function Button({
   variant = "primary",
   href,
   disabled = false,
+  onClick,
 }) {
   const variants = {
     primary: "bg-blue-600 hover:bg-blue-500 text-white",
@@ -20,7 +21,7 @@ export default function Button({
     ${
       disabled
         ? "opacity-50 cursor-not-allowed"
-        : "cursor-pointer hover:scale-[1.02]"
+        : "cursor-pointer hover:-translate-y-1"
     }
     ${variants[variant]}
   `;
@@ -40,7 +41,7 @@ export default function Button({
   }
 
   return (
-    <button className={styles} disabled={disabled}>
+    <button className={styles} disabled={disabled} onClick={onClick}>
       {children}
     </button>
   );
