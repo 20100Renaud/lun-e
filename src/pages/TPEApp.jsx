@@ -1,4 +1,11 @@
 import { useState, useEffect } from "react";
+
+import { motion, AnimatePresence } from "framer-motion";
+import Card from "../components/ui/Card";
+import PageHero from "../components/layout/PageHero";
+import PreviewDesktop from "../assets/Dashboard.webp";
+import PreviewMobile from "../assets/Dashboard_Mobile.webp";
+import Button from "../components/ui/Button";
 import {
   ChartColumn,
   FileText,
@@ -6,13 +13,8 @@ import {
   Euro,
   Monitor,
   Smartphone,
+  ExternalLink,
 } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
-import Card from "../components/ui/Card";
-import PageHero from "../components/layout/PageHero";
-import PreviewDesktop from "../assets/Dashboard.webp";
-import PreviewMobile from "../assets/Dashboard_Mobile.webp";
-import Button from "../components/ui/Button";
 
 const features = [
   { id: "1", Icon: Users, title: "Fichier clients / animaux" },
@@ -80,23 +82,50 @@ export default function TPEApp() {
             </Button>
           </div>
 
+
           {/* Zone d'aperçu */}
-          <div className="relative w-full h-[420px] sm:h-[480px] flex justify-center items-start">
-            <AnimatePresence mode="wait">
-              <motion.img
-                key={device}
-                src={preview}
-                alt={`Aperçu du tableau de bord GEST·AL - ${device}`}
-                initial={{ opacity: 0, y: 8 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -8 }}
-                transition={{ duration: 0.25 }}
-                className={`
-                  absolute top-0 max-h-full object-contain rounded-2xl
-                  ${device === "mobile" ? "max-w-[280px]" : "w-full"}
-                `}
-              />
-            </AnimatePresence>
+          <div className="w-full flex flex-col items-center">
+            {/* Image */}
+            <div className="relative w-full h-[420px] sm:h-[480px] flex justify-center items-start">
+              <AnimatePresence mode="wait">
+                <motion.img
+                  key={device}
+                  src={preview}
+                  alt={`Aperçu du tableau de bord GEST·AL - ${device}`}
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -8 }}
+                  transition={{ duration: 0.25 }}
+                  className={`
+                    max-h-full object-contain rounded-2xl
+                    ${device === "mobile" ? "max-w-[280px]" : "w-full"}
+                  `}
+                />
+              </AnimatePresence>
+            </div>
+
+            {/* Badge Démo */}
+            <a
+              href="https://20100renaud.github.io/GestAl/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="
+                mt-3
+                inline-flex items-center gap-1.5
+                rounded-full border border-purple-500/30
+                bg-purple-500/15
+                px-3 py-1.5
+                text-xs font-medium text-purple-400
+                shadow-lg backdrop-blur-md
+                transition-colors
+                hover:bg-purple-500/30
+                hover:text-purple-300
+                whitespace-nowrap
+              "
+            >
+              Visiter la version de démonstration
+              <ExternalLink size={13} />
+            </a>
           </div>
         </motion.div>
       }
